@@ -6,7 +6,7 @@ I am Sylvain, a Senior Electronic Repair Technician at a quantum computing compa
 
 - 🏋🏻‍♂️ Into CrossFit
 - ☕️ Not a coffee person
-- 😍 Notion lover
+- 😍 Notion addict
 - 📈 Interested in Finance
 
 ## Software Developement Project

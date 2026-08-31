@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Sylvain, a Senior Electronic Repair Technician at a quantum computing company. Finance is one of my guilty pleasures, I will mostly be uploading projects on this topic.
+I am Sylvain, a Senior Electronic Repair Technician at a quantum computing company. Coding and finance are my guilty pleasures, I will mostly be uploading projects on this topic.
 
 ## Some Facts About Me
 
@@ -8,6 +8,16 @@ I am Sylvain, a Senior Electronic Repair Technician at a quantum computing compa
 - ☕️ Not a coffee person
 - 😍 Notion lover
 - 📈 Interested in Finance
+
+## Software Developement Project
+- Finance / Wealth Tracker (Python, Django, PosgreSQL)
+  https://github.com/thelordofexcellence/Finance-Tracker
+
+- Production Flowchart Instruction Project
+  Link
+
+- French Learning Platform Project
+  Link
 
 <!--
 **sylvainmacherel/sylvainmacherel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

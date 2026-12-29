@@ -10,7 +10,7 @@ I am Sylvain, a Senior Electronic Repair Technician at a quantum computing compa
 - 📈 Interested in Finance
 
 ## Software Developement Project
-- Finance / Wealth Tracker (Python, Django, PosgreSQL)
+- Finance / Wealth Tracker (Python, Django, PostgreSQL)
   https://github.com/thelordofexcellence/Finance-Tracker
 
 - Production Flowchart Instruction Project

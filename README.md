@@ -1,23 +1,20 @@
 ## Hi there 👋
 
-I am Sylvain, a Senior Electronic Repair Technician at a quantum computing company. Coding and finance are my guilty pleasures, I will mostly be uploading projects on this topic.
+I am Sylvain, a Senior Electronic Repair Technician at a quantum computing company.
 
 ## Some Facts About Me
 
 - 🏋🏻‍♂️ Into CrossFit
 - ☕️ Not a coffee person
-- 😍 Notion addict
-- 📈 Interested in Finance
+- 🪚 Notion user
+- 📈 Interest in Finance
 
 ## Software Developement Project
-- Finance / Wealth Tracker (Python, Django, PostgreSQL)
-  https://github.com/thelordofexcellence/Finance-Tracker
+- [Visitor Count](https://github.com/thelordofexcellence/visitor_count) : A small web server visitor count 
 
-- Production Flowchart Instruction Project
-  Link
+- 
 
-- French Learning Platform Project
-  Link
+- 
 
 <!--
 **sylvainmacherel/sylvainmacherel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

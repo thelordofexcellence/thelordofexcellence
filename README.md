@@ -12,7 +12,7 @@ I am Sylvain, a Senior Electronic Repair Technician at a quantum computing compa
 ## Software Developement Project
 - [Visitor Count](https://github.com/thelordofexcellence/visitor_count) : A small web server visitor count 
 
-- 
+- [Matplotlib Exercices](https://github.com/thelordofexcellence/matplotlib_exercices) : A Jupyter notebook with some matplotlib plots
 
 - 
 

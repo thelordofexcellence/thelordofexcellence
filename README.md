@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I am Sylvain, a Senior Electronic Repair Technician at a quantum computing company.
+I am Sylvain (nickname Syl), a Senior Electronic Repair Technician at a quantum computing company based in Switzerland. If I get a peak of motivation you could get a chance to see me building something and ship it.
 
 ## Some Facts About Me
 
@@ -14,7 +14,11 @@ I am Sylvain, a Senior Electronic Repair Technician at a quantum computing compa
 
 - [Matplotlib Exercices](https://github.com/thelordofexcellence/matplotlib_exercices) : A Jupyter notebook with some matplotlib plots
 
-- 
+- ...
+
+## Social Media
+
+Naaah, I don't do that! I decided social media aren't for me.
 
 <!--
 **sylvainmacherel/sylvainmacherel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

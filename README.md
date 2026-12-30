@@ -1,6 +1,7 @@
 ## Hi there 👋
 
-I am Sylvain (nickname Syl), a Senior Electronic Repair Technician at a quantum computing company based in Switzerland. If I get a peak of motivation you could get a chance to see me building something and ship it.
+I am Sylvain (nickname Syl), a Senior Electronic Repair Technician at a quantum computing company based in Switzerland.
+If I get a peak of motivation you could get a chance to see me building something and ship it.
 
 ## Some Facts About Me
 

@@ -20,7 +20,7 @@ If I get a peak of motivation you could get a chance to see me building an idea 
 
 ## Social Media
 
-Naaah, I don't do that! I decided social media aren't for me.
+Naaah, I don't do that! I decided social media isn't for me.
 
 <!--
 **sylvainmacherel/sylvainmacherel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
